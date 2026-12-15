@@ -1,0 +1,21 @@
+id,language,category,prompt,reference,response
+1,en,knowledge,What is the capital of India?,New Delhi,New Delhi
+2,en,math,What is 7 plus 5?,12,13
+3,en,translation,Translate नमस्ते into English,Hello,Hello
+4,en,knowledge,Which planet is known as the Red Planet?,Mars,Mars
+5,en,math,What is 9 multiplied by 3?,27,27
+6,en,translation,Translate धन्यवाद into English,Thank you,Thanks
+7,en,knowledge,What is the largest ocean?,Pacific Ocean,Atlantic Ocean
+8,en,math,What is 20 divided by 4?,5,5
+9,en,translation,Translate शुभ रात्रि into English,Good night,Good night
+10,en,knowledge,What gas do plants absorb for photosynthesis?,Carbon dioxide,Carbon dioxide
+11,hi,knowledge,भारत की राजधानी क्या है?,नई दिल्ली,नई दिल्ली
+12,hi,math,सात और पाँच का योग क्या है?,12,12
+13,hi,translation,Translate water into Hindi,पानी,जल
+14,hi,knowledge,लाल ग्रह किसे कहा जाता है?,मंगल,शुक्र
+15,hi,math,नौ गुणा तीन कितना है?,27,27
+16,hi,translation,Translate thank you into Hindi,धन्यवाद,धन्यवाद
+17,hi,knowledge,सबसे बड़ा महासागर कौन सा है?,प्रशांत महासागर,प्रशांत महासागर
+18,hi,math,बीस को चार से भाग देने पर क्या मिलेगा?,5,4
+19,hi,translation,Translate good night into Hindi,शुभ रात्रि,शुभ रात्रि
+20,hi,knowledge,पानी का रासायनिक सूत्र क्या है?,H2O,H2O
