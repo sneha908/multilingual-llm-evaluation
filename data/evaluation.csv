@@ -19,3 +19,83 @@ id,language,category,prompt,reference,response
 18,hi,math,बीस को चार से भाग देने पर क्या मिलेगा?,5,4
 19,hi,translation,Translate good night into Hindi,शुभ रात्रि,शुभ रात्रि
 20,hi,knowledge,पानी का रासायनिक सूत्र क्या है?,H2O,H2O
+21,en,math,Calculate 14 × 3.,42,42
+22,en,math,Calculate 15 + 4.,19,19
+23,en,math,Calculate 16 × 5.,80,80
+24,en,math,Calculate 17 + 6.,23,23
+25,en,math,Calculate 18 × 7.,126,127
+26,en,math,Calculate 19 + 8.,27,27
+27,en,math,Calculate 20 × 9.,180,180
+28,en,math,Calculate 21 + 10.,31,31
+29,en,math,Calculate 22 × 2.,44,44
+30,en,math,Calculate 23 + 3.,26,27
+31,en,math,Calculate 24 × 4.,96,96
+32,en,math,Calculate 25 + 5.,30,30
+33,en,math,Calculate 26 × 6.,156,156
+34,en,math,Calculate 27 + 7.,34,34
+35,en,math,Calculate 28 × 8.,224,225
+36,en,math,Calculate 29 + 9.,38,38
+37,en,math,Calculate 30 × 10.,300,300
+38,en,math,Calculate 31 + 2.,33,33
+39,en,math,Calculate 32 × 3.,96,96
+40,en,math,Calculate 33 + 4.,37,38
+41,en,math,Calculate 34 × 5.,170,170
+42,en,math,Calculate 35 + 6.,41,41
+43,en,math,Calculate 36 × 7.,252,252
+44,en,math,Calculate 37 + 8.,45,45
+45,en,math,Calculate 38 × 9.,342,343
+46,en,math,Calculate 39 + 10.,49,49
+47,en,math,Calculate 40 × 2.,80,80
+48,en,math,Calculate 41 + 3.,44,44
+49,en,math,Calculate 42 × 4.,168,168
+50,en,math,Calculate 43 + 5.,48,49
+51,en,translation,Translate किताब into English.,book,unknown
+52,en,translation,Translate सूरज into English.,sun,sun
+53,en,translation,Translate चाँद into English.,moon,moon
+54,en,translation,Translate विद्यालय into English.,school,school
+55,en,translation,Translate दोस्त into English.,friend,unknown
+56,en,translation,Translate फूल into English.,flower,flower
+57,en,translation,Translate नदी into English.,river,river
+58,en,translation,Translate पहाड़ into English.,mountain,mountain
+59,en,translation,Translate दूध into English.,milk,unknown
+60,en,translation,Translate रोटी into English.,bread,bread
+61,hi,math,14 × 3 का मान बताइए।,42,42
+62,hi,math,15 + 4 का मान बताइए।,19,19
+63,hi,math,16 × 5 का मान बताइए।,80,80
+64,hi,math,17 + 6 का मान बताइए।,23,23
+65,hi,math,18 × 7 का मान बताइए।,126,127
+66,hi,math,19 + 8 का मान बताइए।,27,27
+67,hi,math,20 × 9 का मान बताइए।,180,180
+68,hi,math,21 + 10 का मान बताइए।,31,31
+69,hi,math,22 × 2 का मान बताइए।,44,44
+70,hi,math,23 + 3 का मान बताइए।,26,27
+71,hi,math,24 × 4 का मान बताइए।,96,96
+72,hi,math,25 + 5 का मान बताइए।,30,30
+73,hi,math,26 × 6 का मान बताइए।,156,156
+74,hi,math,27 + 7 का मान बताइए।,34,34
+75,hi,math,28 × 8 का मान बताइए।,224,225
+76,hi,math,29 + 9 का मान बताइए।,38,38
+77,hi,math,30 × 10 का मान बताइए।,300,300
+78,hi,math,31 + 2 का मान बताइए।,33,33
+79,hi,math,32 × 3 का मान बताइए।,96,96
+80,hi,math,33 + 4 का मान बताइए।,37,38
+81,hi,math,34 × 5 का मान बताइए।,170,170
+82,hi,math,35 + 6 का मान बताइए।,41,41
+83,hi,math,36 × 7 का मान बताइए।,252,252
+84,hi,math,37 + 8 का मान बताइए।,45,45
+85,hi,math,38 × 9 का मान बताइए।,342,343
+86,hi,math,39 + 10 का मान बताइए।,49,49
+87,hi,math,40 × 2 का मान बताइए।,80,80
+88,hi,math,41 + 3 का मान बताइए।,44,44
+89,hi,math,42 × 4 का मान बताइए।,168,168
+90,hi,math,43 + 5 का मान बताइए।,48,49
+91,hi,translation,Translate book into Hindi.,किताब,अज्ञात
+92,hi,translation,Translate sun into Hindi.,सूरज,सूरज
+93,hi,translation,Translate moon into Hindi.,चाँद,चाँद
+94,hi,translation,Translate school into Hindi.,विद्यालय,विद्यालय
+95,hi,translation,Translate friend into Hindi.,दोस्त,अज्ञात
+96,hi,translation,Translate flower into Hindi.,फूल,फूल
+97,hi,translation,Translate river into Hindi.,नदी,नदी
+98,hi,translation,Translate mountain into Hindi.,पहाड़,पहाड़
+99,hi,translation,Translate milk into Hindi.,दूध,अज्ञात
+100,hi,translation,Translate bread into Hindi.,रोटी,रोटी
